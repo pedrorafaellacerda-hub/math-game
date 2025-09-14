@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo de Matemática - Frações</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header class="game-header">
+            <h1>🧮 Batalha de Frações 🧮</h1>
+            <div class="score-board">
+                <div class="player-score" id="player1-score">
+                    <span class="player-name">Jogador 1</span>
+                    <span class="score">0</span>
+                </div>
+                <div class="vs">VS</div>
+                <div class="player-score" id="player2-score">
+                    <span class="player-name">Jogador 2</span>
+                    <span class="score">0</span>
+                </div>
+            </div>
+            <div class="question-counter">
+                Questão <span id="current-question">1</span> de 10
+            </div>
+        </header>
+
+        <main class="game-main">
+            <div class="question-display">
+                <div class="question-text" id="question-text">
+                    Clique em "Iniciar Jogo" para começar!
+                </div>
+            </div>
+
+            <div class="players-area">
+                <div class="player-area" id="player1-area">
+                    <div class="player-info">
+                        <h3>Jogador 1</h3>
+                        <div class="player-input">
+                            <input type="text" id="player1-input" placeholder="Digite sua resposta..." disabled>
+                            <button id="player1-submit" disabled>Responder</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="player-area" id="player2-area">
+                    <div class="player-info">
+                        <h3>Jogador 2</h3>
+                        <div class="player-input">
+                            <input type="text" id="player2-input" placeholder="Digite sua resposta..." disabled>
+                            <button id="player2-submit" disabled>Responder</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <div class="game-controls">
+            <button id="start-game" class="start-btn">Iniciar Jogo</button>
+            <button id="next-question" class="next-btn" style="display: none;">Próxima Questão</button>
+            <button id="restart-game" class="restart-btn" style="display: none;">Jogar Novamente</button>
+        </div>
+
+        <div class="result-display" id="result-display">
+            <!-- Resultados serão mostrados aqui -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
